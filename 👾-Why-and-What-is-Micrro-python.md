@@ -2,7 +2,7 @@
 ![paveikslas](https://user-images.githubusercontent.com/101589529/159711609-ca6aed1c-4e3a-4614-87dc-34862afe5667.png)
 
 
-Why Micro Python.
+Why Micro Python?
 
  Micro Python is a reimplementation of Python 3 for microcontrollers and embedded systems. It’s also a staggering feat of engineering to have a reimplementation of Python that works under such constrained circumstances.  Why is this important?  Micro‐Python empowers people:  it brings one of the most beautiful,  easy-to-learn,  and expressive programming languages to the world of embedded development. 
 
