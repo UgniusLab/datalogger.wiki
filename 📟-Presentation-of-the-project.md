@@ -1,0 +1,1 @@
+![paveikslas](https://user-images.githubusercontent.com/101589529/159699442-9298c0e2-bc15-42bc-bf9d-28e9761a5d76.png)
