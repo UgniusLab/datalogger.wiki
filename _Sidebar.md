@@ -5,7 +5,6 @@
 
 # **List of interesting things🐵**
 
-  * 📟 [Presentation of the project](https://github.com/UgniusLab/datalogger/wiki/%F0%9F%93%9F-Presentation-of-the-project)
 
   * ✅ [Requirements](https://github.com/UgniusLab/datalogger/wiki/%E2%9C%85-Requirements)
 
