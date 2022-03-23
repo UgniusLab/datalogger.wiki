@@ -3,7 +3,7 @@
 
 * 🏠 [home](https://github.com/UgniusLab/datalogger/wiki)
 
-# **🐵List of interesting things🐵**
+# **List of interesting things🐵**
 
   * 📟 [Presentation of the project](https://github.com/UgniusLab/datalogger/wiki/%F0%9F%93%9F-Presentation-of-the-project)
 
