@@ -4,12 +4,19 @@
 In the beginning, we are importing modules from esp32.
 
 "from machine import Pin, I2C, Timer, SPI, SoftSPi
+
 import machine
+
 import os
+
 import sdcard
+
 import time
+
 import ssd1306
+
 from dht import DHT11
+
 from pcf8523 import PCF8523"
 
 The next step is to connect I2C, SoftSPI, oled, rtc, define all switches, and connect Mitutoyo with pins.
