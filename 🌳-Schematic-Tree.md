@@ -149,6 +149,13 @@ Then there is an entrance into this state. The OLED screen shows that measuremen
 
 
 
+At the end of the code, there are few line of code.
+
+  while time.ticks_diff(time.ticks_ms(), start) < 100:
+
+        time.sleep_ms(10) 
+these 2 lines gives refresh the loop every 100ms and this means you need to press the button for 100ms that program could detect a rising edge.
+
 
 
 
