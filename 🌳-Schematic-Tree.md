@@ -49,7 +49,7 @@ In this code, there are  4 functions all of these functions are used to communic
 
 So now I explain how does the function work and what do they do communicate together.
 
-![paveikslas](https://user-images.githubusercontent.com/101589529/161423830-82d16678-0df8-4d68-a23d-a43f65caf14a.png)
+![paveikslas](https://user-images.githubusercontent.com/101589529/161549823-31b6fcbc-1f5f-4cb0-85ae-39b4794ccecf.png)
 
 
 ### functio request()
